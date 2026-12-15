@@ -6,7 +6,10 @@ admin page at `/admin`, powered by [Sveltia CMS](https://github.com/sveltia/svel
 which is free and open source.
 
 ```
-index.html          page structure
+index.html          home page (intro + featured photo)
+about.html          About page
+work.html           Work page
+contact.html        Contact page
 css/styles.css      colours, fonts, layout (palette variables at the top)
 js/main.js          fills the page from content/site.json
 content/site.json   ALL site text and image paths
@@ -63,7 +66,9 @@ Every change is saved in GitHub's history, so any mistake can be undone.
 
 - The colours are at the top of `css/styles.css` (`--bg`, `--accent`, `--ink`, `--muted`).
 - The fonts are Cormorant Garamond, Newsreader and Montserrat, loaded from Google Fonts in `index.html`.
-- To add a new kind of content, add the field in `admin/config.yml`, then add it in `index.html`
+- The four pages share the same header and footer; a menu change must be made in all four files.
+- The home photo is never cropped: a portrait photo sits beside the intro, a wide one becomes a full-width banner.
+- To add a new kind of content, add the field in `admin/config.yml`, then add it to the relevant page
   using `data-field="section.field"`. Plain text fields need nothing more. Lists, such as work items, need rendering code in `js/main.js`.
 - Keep paths relative, as in `css/styles.css`, not `/css/styles.css`, because the site lives in the `/ArzinaLakhani/` subfolder.
 

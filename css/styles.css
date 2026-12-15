@@ -28,6 +28,9 @@ html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
 
 body {
   margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
   background: var(--bg);
   color: var(--ink);
   font-family: var(--font-body);
@@ -124,7 +127,8 @@ a { color: inherit; }
   transition: background-size 0.3s ease;
 }
 .nav-list a:hover,
-.nav-list a:focus-visible { background-size: 100% 1px; }
+.nav-list a:focus-visible,
+.nav-list a[aria-current="page"] { background-size: 100% 1px; }
 
 /* ---------- Shared type ---------- */
 
@@ -195,33 +199,50 @@ a { color: inherit; }
   line-height: 1.4;
 }
 
-/* ---------- Featured banner ---------- */
+/* ---------- Featured photo ----------
+   The whole photo is always shown, never cropped.
+   Wide photo: full-width banner under the intro.
+   Portrait photo (.home.is-portrait, set by main.js): intro left, photo right. */
 
 .banner {
-  margin-top: clamp(2.5rem, 5vw, 4rem);
-  margin-bottom: 0;
+  margin: clamp(2.5rem, 5vw, 4rem) 0 0;
 }
 
 .banner img {
   width: 100%;
-  aspect-ratio: 1565 / 330;
-  object-fit: cover;
-  object-position: center 42%;
+  height: auto;
   border-radius: var(--radius);
   background: #e7e0d4;
 }
 
-@media (max-width: 900px) {
-  .banner img { aspect-ratio: 16 / 7; }
-}
-@media (max-width: 560px) {
-  .banner img { aspect-ratio: 4 / 3; object-position: 30% 50%; }
+@media (min-width: 860px) {
+  .home.is-portrait {
+    display: grid;
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: clamp(2.5rem, 5vw, 5rem);
+    align-items: center;
+  }
+  .home.is-portrait .banner {
+    margin-top: clamp(2.5rem, 5vw, 4rem);
+  }
+  /* Keep a tall photo within the screen height, still uncropped. */
+  .home.is-portrait .banner img {
+    width: auto;
+    max-width: 100%;
+    max-height: 82vh;
+    margin-left: auto;
+  }
 }
 
 /* ---------- Sections ---------- */
 
 .section {
   padding-top: clamp(4rem, 9vw, 8rem);
+}
+
+/* Main section of the About / Work / Contact pages */
+.page-section {
+  padding-top: clamp(2.5rem, 5vw, 4rem);
 }
 
 /* About */
@@ -393,7 +414,7 @@ a { color: inherit; }
 
 /* ---------- Loading / reveal ---------- */
 
-main { transition: opacity 0.5s ease; }
+main { flex: 1 0 auto; transition: opacity 0.5s ease; }
 main.is-loading { opacity: 0; }
 
 .load-error {

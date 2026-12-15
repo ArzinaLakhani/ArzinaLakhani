@@ -84,6 +84,13 @@
 
     document.querySelectorAll("[data-src-field]").forEach(function (img) {
       var src = safeSrc(get(data, img.getAttribute("data-src-field")));
+      var home = img.closest(".home");
+      if (home) {
+        // Choose the layout from the photo's shape once it has loaded.
+        img.addEventListener("load", function () {
+          home.classList.toggle("is-portrait", img.naturalHeight > img.naturalWidth);
+        });
+      }
       if (src) img.src = src;
       img.alt = get(data, img.getAttribute("data-alt-field") || "") || "";
     });
@@ -98,6 +105,7 @@
 
   function renderWork(data) {
     var list = document.getElementById("work-list");
+    if (!list) return;
     var items = get(data, "work.items") || [];
     list.textContent = "";
 
@@ -131,12 +139,13 @@
       list.appendChild(li);
     });
 
-    if (!items.length) document.getElementById("work").hidden = true;
+    if (!items.length) list.hidden = true;
   }
 
   function renderContact(data) {
     var email = String(get(data, "contact.email")).trim();
     var emailLink = document.getElementById("contact-email");
+    if (!emailLink) return;
     if (email) {
       emailLink.href = "mailto:" + email;
       emailLink.textContent = email;
@@ -161,8 +170,12 @@
     });
   }
 
+  // Home page uses the SEO title; other pages use "Page — Name".
   function renderMeta(data) {
-    var title = get(data, "seo.title") || get(data, "name");
+    var page = document.body.getAttribute("data-page-title");
+    var title = page
+      ? page + " — " + (get(data, "name") || "")
+      : get(data, "seo.title") || get(data, "name");
     if (title) document.title = title;
     var desc = get(data, "seo.description");
     if (desc) document.querySelector('meta[name="description"]').setAttribute("content", desc);
@@ -172,7 +185,16 @@
     document.getElementById("main").classList.remove("is-loading");
   }
 
+  // Underline the menu link for the current page.
+  function markCurrentNav() {
+    var here = location.pathname.split("/").pop() || "index.html";
+    document.querySelectorAll(".nav-list a").forEach(function (a) {
+      if (a.getAttribute("href") === here) a.setAttribute("aria-current", "page");
+    });
+  }
+
   document.getElementById("year").textContent = new Date().getFullYear();
+  markCurrentNav();
 
   fetch(CONTENT_URL, { cache: "no-cache" })
     .then(function (res) {
@@ -184,7 +206,16 @@
       renderWork(data);
       renderContact(data);
       renderMeta(data);
-      reveal();
+      // On the home page, wait briefly for the photo so the layout doesn't jump.
+      var photo = document.querySelector(".home img");
+      if (photo && photo.getAttribute("src") && !photo.complete) {
+        var done = function () { reveal(); };
+        photo.addEventListener("load", done, { once: true });
+        photo.addEventListener("error", done, { once: true });
+        setTimeout(done, 1500);
+      } else {
+        reveal();
+      }
     })
     .catch(function (err) {
       console.error("Could not load site content:", err);

@@ -19,34 +19,42 @@
     "intro": "",
     "items": [
       {
-        "title": "[Placeholder] Title of a research paper",
+        "title": "COP31 Policy Brief for Climate Mobility Justice",
+        "type": "Policy brief",
+        "year": "2026",
+        "description": "Developed for COP31, this policy brief draws on five years of learning from the International School on Climate Mobilities and Beyond Climate Collaborative’s (BCC) Voices on the Move survey. Building on BCC’s emerging Just-SHAPE framework, it translates climate mobility justice into practical recommendations for ten groups of actors, from policymakers and humanitarian organisations to frontline communities, researchers, and funders. It calls for shared decision-making, recognition of lived experience as expertise, and accountability for the conditions that drive displacement, shifting the conversation from agency to accountability.",
+        "link": "https://cdn.prod.website-files.com/677dd17e4341e7eb84860c4f/6aea2ab4459b79e034dad6a3_COP31%20CMJ%20Policy%20Brief%20(BCC).pdf",
+        "link_label": "Read here"
+      },
+      {
+        "title": "COP30 Policy Brief for Climate Mobility Justice",
         "type": "Paper",
         "year": "2025",
-        "description": "One or two sentences on what the paper asks and what it found.",
-        "link": "",
+        "description": "Developed for COP30, this policy brief draws on lessons from the 2024 and 2025 International School on Climate Mobilities and BCC’s ongoing work. It sets out five key messages for advancing climate mobility justice, calling on policymakers, researchers, practitioners, funders, and advocates to address structural drivers of vulnerability, centre community leadership, prevent forced displacement, and pursue cross-sectoral solutions. It reframes climate (im)mobilities not simply as challenges to manage, but as a critical site for justice, dignity, agency, and systemic transformation.",
+        "link": "https://cdn.prod.website-files.com/677dd17e4341e7eb84860c4f/6aea76a31220582428af84a6_From%20Vulnerability%20to%20Agency-%20It%E2%80%99s%20Time%20for%20Climate%20Mobility%20Justice.pdf",
         "link_label": "Read"
       },
       {
-        "title": "[Placeholder] Title of a policy report",
+        "title": "BCC Voices on the Move Report",
         "type": "Report",
         "year": "2024",
-        "description": "One or two sentences on the report, who it was for, and its recommendations.",
-        "link": "",
-        "link_label": "Read"
-      },
-      {
-        "title": "[Placeholder] Title of a project",
-        "type": "Project",
-        "year": "2023",
-        "description": "One or two sentences on the project, the partners involved, and your role.",
+        "description": "Co-authored this global survey report, drawing on 120 responses from emerging leaders across 54 countries to examine the challenges, needs, and aspirations of those advancing climate mobility justice. Combining survey findings with community consultations and individual conversations, the report highlights persistent barriers including exclusion from decision-making, funding gaps, and weak legal protections. It sets out recommendations for strengthening locally-led initiatives, investing in emerging leadership, and centering community knowledge and agency in climate mobility action.",
         "link": "",
         "link_label": "View"
+      },
+      {
+        "title": "Climate Mobility Justice: An Explainer",
+        "type": "Paper",
+        "year": "2026",
+        "description": "Developed as an accessible introduction to climate mobility justice, this explainer examines the concepts, definitions, data, and legal frameworks shaping conversations around climate-related (im)mobilities. It introduces a critical framework centered on power, accountability, lived experience, and community self-determination, inviting students, advocates, policymakers, and practitioners to rethink how climate mobility is understood and addressed.",
+        "link": "",
+        "link_label": "Read"
       }
     ]
   },
   "contact": {
     "heading": "Get in touch.",
-    "text": "[Placeholder] For research collaborations, speaking, or policy work, the best way to reach me is by email.",
+    "text": "For research collaborations, speaking, or policy work, the best way to reach me is by email.",
     "email": "arzinalakhani@gmail.com",
     "links": [
       {
@@ -54,8 +62,8 @@
         "url": "https://www.linkedin.com/in/arzina-lakhani/"
       },
       {
-        "label": "Google Scholar",
-        "url": "https://scholar.google.com/"
+        "label": "ORCID",
+        "url": "https://orcid.org/0009-0003-3032-3230"
       }
     ]
   },

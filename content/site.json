@@ -15,32 +15,32 @@
     "bio": "I am interested in the relationships people build with places, what happens when those relationships are disrupted, and who gets to decide what comes next. My work sits at the intersection of migration, climate change, and urban development, examining how communities navigate environmental change and how institutions shape the possibilities of staying, moving, and rebuilding.\n\nI hold an MSc in Migration Studies from the University of Oxford and dual undergraduate degrees, a B.A. in International Affairs and a B.S. in Public Health, from George Washington University. I am a systems thinker working across climate policy, community research, healthcare strategy, and sustainability. From riverbank communities in Hyderabad to climate resilience initiatives in the United States, I am drawn to questions of belonging, inequality, and the everyday work of building more just futures."
   },
   "work": {
-    "heading": "Selected work",
+    "heading": "Publications",
     "intro": "",
     "items": [
+      {
+        "title": "A Theory of Climate Mobility Justice: Interrogating Climate Mobility Regimes within the United Nations Framework Convention on Climate Change",
+        "type": "Book chapter",
+        "year": "2027",
+        "description": "Examines how climate mobility is understood, governed, and contested within the United Nations Framework Convention on Climate Change (UNFCCC). Develops a theoretical framework for climate mobility justice, interrogating the institutional regimes, power relations, and assumptions that shape international responses to climate-related movement and immobility.",
+        "link": "",
+        "link_label": "Read"
+      },
+      {
+        "title": "Temporal Traps: Environmental Adaptation, Ontological Simplification, and Temporal Dispossession on the Musi River",
+        "type": "Paper",
+        "year": "2026",
+        "description": "Situating the Musi River Rejuvenation Project within wider debates on climate adaptation, urban environmental governance, and displacement, this dissertation examines how competing understandings of the river produce unequal claims to urban space and environmental futures. Drawing on fieldwork in Hyderabad, it develops the concept of temporal dispossession to interrogate how state-led adaptation projects privilege particular histories, forms of knowledge, and temporal horizons while marginalizing the lived relationships through which residents make and sustain the city. It argues that dispossession operates not only through the loss of land, but also through the reordering of whose attachments, histories, and futures are recognized as legitimate.\n\nArzina Lakhani (2026). MSc Dissertation, University of Oxford.",
+        "link": "",
+        "link_label": ""
+      },
       {
         "title": "COP31 Policy Brief for Climate Mobility Justice",
         "type": "Policy brief",
         "year": "2026",
         "description": "Developed for COP31, this policy brief draws on five years of learning from the International School on Climate Mobilities and Beyond Climate Collaborative’s (BCC) Voices on the Move survey. Building on BCC’s emerging Just-SHAPE framework, it translates climate mobility justice into practical recommendations for ten groups of actors, from policymakers and humanitarian organisations to frontline communities, researchers, and funders. It calls for shared decision-making, recognition of lived experience as expertise, and accountability for the conditions that drive displacement, shifting the conversation from agency to accountability.",
         "link": "https://cdn.prod.website-files.com/677dd17e4341e7eb84860c4f/6aea2ab4459b79e034dad6a3_COP31%20CMJ%20Policy%20Brief%20(BCC).pdf",
-        "link_label": "Read here"
-      },
-      {
-        "title": "COP30 Policy Brief for Climate Mobility Justice",
-        "type": "Paper",
-        "year": "2025",
-        "description": "Developed for COP30, this policy brief draws on lessons from the 2024 and 2025 International School on Climate Mobilities and BCC’s ongoing work. It sets out five key messages for advancing climate mobility justice, calling on policymakers, researchers, practitioners, funders, and advocates to address structural drivers of vulnerability, centre community leadership, prevent forced displacement, and pursue cross-sectoral solutions. It reframes climate (im)mobilities not simply as challenges to manage, but as a critical site for justice, dignity, agency, and systemic transformation.",
-        "link": "https://cdn.prod.website-files.com/677dd17e4341e7eb84860c4f/6aea76a31220582428af84a6_From%20Vulnerability%20to%20Agency-%20It%E2%80%99s%20Time%20for%20Climate%20Mobility%20Justice.pdf",
-        "link_label": "Read"
-      },
-      {
-        "title": "BCC Voices on the Move Report",
-        "type": "Report",
-        "year": "2024",
-        "description": "Co-authored this global survey report, drawing on 120 responses from emerging leaders across 54 countries to examine the challenges, needs, and aspirations of those advancing climate mobility justice. Combining survey findings with community consultations and individual conversations, the report highlights persistent barriers including exclusion from decision-making, funding gaps, and weak legal protections. It sets out recommendations for strengthening locally-led initiatives, investing in emerging leadership, and centering community knowledge and agency in climate mobility action.",
-        "link": "",
-        "link_label": "View"
+        "link_label": "PDF"
       },
       {
         "title": "Climate Mobility Justice: An Explainer",
@@ -48,7 +48,23 @@
         "year": "2026",
         "description": "Developed as an accessible introduction to climate mobility justice, this explainer examines the concepts, definitions, data, and legal frameworks shaping conversations around climate-related (im)mobilities. It introduces a critical framework centered on power, accountability, lived experience, and community self-determination, inviting students, advocates, policymakers, and practitioners to rethink how climate mobility is understood and addressed.",
         "link": "",
-        "link_label": "Read"
+        "link_label": "PDF"
+      },
+      {
+        "title": "COP30 Policy Brief for Climate Mobility Justice",
+        "type": "Paper",
+        "year": "2025",
+        "description": "Developed for COP30, this policy brief draws on lessons from the 2024 and 2025 International School on Climate Mobilities and BCC’s ongoing work. It sets out five key messages for advancing climate mobility justice, calling on policymakers, researchers, practitioners, funders, and advocates to address structural drivers of vulnerability, centre community leadership, prevent forced displacement, and pursue cross-sectoral solutions. It reframes climate (im)mobilities not simply as challenges to manage, but as a critical site for justice, dignity, agency, and systemic transformation.",
+        "link": "https://cdn.prod.website-files.com/677dd17e4341e7eb84860c4f/6aea76a31220582428af84a6_From%20Vulnerability%20to%20Agency-%20It%E2%80%99s%20Time%20for%20Climate%20Mobility%20Justice.pdf",
+        "link_label": "PDF"
+      },
+      {
+        "title": "BCC Voices on the Move Report",
+        "type": "Report",
+        "year": "2024",
+        "description": "Co-authored this global survey report, drawing on 120 responses from emerging leaders across 54 countries to examine the challenges, needs, and aspirations of those advancing climate mobility justice. Combining survey findings with community consultations and individual conversations, the report highlights persistent barriers including exclusion from decision-making, funding gaps, and weak legal protections. It sets out recommendations for strengthening locally-led initiatives, investing in emerging leadership, and centering community knowledge and agency in climate mobility action.",
+        "link": "",
+        "link_label": "PDF"
       }
     ]
   },
